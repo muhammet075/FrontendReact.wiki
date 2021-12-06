@@ -4,6 +4,6 @@ Het concept is het zelfde als de repo van <a href="https://github.com/muhammet07
 
 <br/>
 De app is gedployed op heroku 🚀<br/>
-<a href="https://frontendapplications.herokuapp.com/>https://frontendapplications.herokuapp.com/
+<a href="https://frontendapplications.herokuapp.com/">https://frontendapplications.herokuapp.com/
 </a>
 
