@@ -1,1 +1,3 @@
 Voor de herkansing voor Frontend Applications heb ik mijn eindopdracht opnieuw gemaakt in React. Ik had het eerst met Nodejs, Express en EJS gemaakt en nu in React. 
+
+Tijdens het ontwikkelen van mijn React project heb ik nieuwe technieken geleerd en ook vind ik het fijner om in React te werken. Het is razend snel, veel is dynamisch er worden geen nieuwe pagina's enzo opgeladen waardoor React echt snel is. Ik heb geleerd om componenten te maken, data in te laden en een React Router op te zetten.
