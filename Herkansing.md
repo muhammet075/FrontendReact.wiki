@@ -1,0 +1,1 @@
+Voor de herkansing voor Frontend Applications heb ik mijn eindopdracht opnieuw gemaakt in React. Ik had het eerst met Nodejs, Express en EJS gemaakt en nu in React. 
