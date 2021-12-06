@@ -24,3 +24,5 @@ function App() {
   );
 }
 ```
+
+Aan het eind van dit project heb ik in de terminal de commando `npm run build` uitgevoerd om de het project te deployen. Vervolgens heb ik de 'build' map upgeload op Netlify en is het automatisch gedeployed.
