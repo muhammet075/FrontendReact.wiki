@@ -1,1 +1,1 @@
-https://frontendapps-react.netlify.app/
+Muhammet Kömür - 500828833 - Information Design - Frontend Applications
