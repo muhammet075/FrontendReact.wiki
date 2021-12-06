@@ -1,4 +1,4 @@
-##Wat is React?
+## Wat is React?
 <br/>
 React JS is een flexibel Javascript framework waarmee interactieve gebruikersinterfaces
 User Interface zijn elementen in een webpagina of (web-)applicatie die gebruikersinvoer en tonen van data mogelijk maken.
