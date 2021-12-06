@@ -1,0 +1,3 @@
+ReactJS is een framework dat met Javascript gemaakt is om interactieve gebruikersinterfaces te maken. User Interface zijn elementen in een webpagina of (web-)applicatie die gebruikersinvoer en tonen van data mogelijk maken. De meeste websites werken ongeveer het zelfde, je navigeert binnen de website steeds naar andere pagina's. De website moet steeds nieuwe content laden en opvragen. Bij React gebeurd dat allemaal dynamisch en daardoor is het een super snelle framework. React is oorspronkelijk ontwikkeld door Jordan Walke, een medewerker van Facebook. Tegenwoordig is React open-source en kan er vrij gebruik van worden gemaakt.
+
+bron: https://ambrero.nl/kennis/react
